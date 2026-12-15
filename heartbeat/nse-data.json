@@ -1,14 +1,14 @@
 {
  "note": "nse-data pipeline heartbeat; counts only",
- "updated_utc": "2026-12-15T16:45:23Z",
+ "updated_utc": "2026-12-15T22:55:53Z",
  "latest": {
-  "run_id": "49586649626",
+  "run_id": "49668332259",
   "attempt": "1",
   "event": "schedule",
   "job": "success",
   "start": "",
   "end": "",
-  "utc": "2026-12-15T16:45:23Z",
+  "utc": "2026-12-15T22:55:53Z",
   "days": 1,
   "last_date": "2026-12-15",
   "status_counts": {
@@ -17,21 +17,6 @@
   "red_or_unresolved": 0
  },
  "runs": [
-  {
-   "run_id": "44827326821",
-   "attempt": "1",
-   "event": "schedule",
-   "job": "success",
-   "start": "",
-   "end": "",
-   "utc": "2026-11-20T22:15:13Z",
-   "days": 1,
-   "last_date": "2026-11-20",
-   "status_counts": {
-    "OK": 1
-   },
-   "red_or_unresolved": 0
-  },
   {
    "run_id": "44832122762",
    "attempt": "1",
@@ -914,6 +899,21 @@
    "start": "",
    "end": "",
    "utc": "2026-12-15T16:45:23Z",
+   "days": 1,
+   "last_date": "2026-12-15",
+   "status_counts": {
+    "OK": 1
+   },
+   "red_or_unresolved": 0
+  },
+  {
+   "run_id": "49668332259",
+   "attempt": "1",
+   "event": "schedule",
+   "job": "success",
+   "start": "",
+   "end": "",
+   "utc": "2026-12-15T22:55:53Z",
    "days": 1,
    "last_date": "2026-12-15",
    "status_counts": {
